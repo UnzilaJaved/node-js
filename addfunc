@@ -1,0 +1,6 @@
+const number1=5
+const number2=10
+function sum(){
+    console.log(`sum of 1 and 2 is ${number1+number2}`)
+}
+sum()
